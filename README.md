@@ -6,8 +6,8 @@ My daily and weekly Python practice.
 
 | Exercise | Topic | Status |
 | --- | --- | --- |
-| [Day 01](day_01/notes.md) | Salary aggregator: streaming input, filtering, metrics | Tests written, solution to do |
-| [Week 01](week_01/notes.md) | Salary report command-line tool | To do |
+| [Day 01](day_01/notes.md) | Salary aggregator: streaming input, filtering, metrics | Done |
+| Week 01 | Salary report command-line tool | To do |
 
 ## Layout
 

@@ -1,0 +1,19 @@
+{
+    "editor.quickSuggestions": {
+        "other": "offWhenInlineCompletions",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.inlineSuggest.enabled": false,
+    "editor.suggest.showInlineDetails": false,
+    // "editor.suggest.showStatusBar": false,
+    // "editor.suggest.showIcons": false,
+    // "editor.suggest.showMethods": false,
+    // "editor.suggest.showFunctions": false,
+    // "editor.suggest.showConstructors": false,
+    // "editor.suggest.showFields": false,
+    // "editor.suggest.showVariables": false,
+    // "editor.suggest.showClasses": false,
+    // "editor.suggest.showStructs": false,
+    // "editor.suggest.showInterfaces": false,
+}

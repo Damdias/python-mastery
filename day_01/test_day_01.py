@@ -1,3 +1,4 @@
+from algorithm import first_unique_char
 from task import Employee, aggregate_employees
 
 
@@ -24,6 +25,7 @@ SAMPLE = [
 
 
 def test_sample_data() -> None:
+    print(SAMPLE)
     assert aggregate_employees(SAMPLE) == {
         "IT": {
             "employee_count": 3,
@@ -97,3 +99,13 @@ def test_departments_are_aggregated_independently() -> None:
     combined = aggregate_employees([it[0], hr[0], it[1]])
 
     assert combined == aggregate_employees(it) | aggregate_employees(hr)
+
+
+def test_first_unique_char():
+    assert first_unique_char("swiss") == "w"
+    assert first_unique_char("leetcode") == "l"
+    assert first_unique_char("aabbcc") is None
+    assert first_unique_char("") is None
+    assert first_unique_char("a") == "a"
+    assert first_unique_char("aabbcdd") == "c"
+    assert first_unique_char("aA") == "a"
