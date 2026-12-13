@@ -1,6 +1,6 @@
 ---
 name: scaffold-day
-description: Create task.py, algorithm.py and test_day_NN.py for a day_NN/ exercise from the notes.md the user wrote, using the skeletons in the notes and unit tests for both, with the algorithm tests commented out until the task is done. Use when the user has added notes.md to a day folder and wants the files set up, scaffolded or generated. It does not solve the exercise.
+description: Format the notes.md of a day_NN/ exercise as clean Markdown, then create task.py, algorithm.py and test_day_NN.py from it, using the skeletons in the notes and unit tests for both, with the algorithm tests commented out until the task is done. Use when the user has added notes.md to a day folder and wants the files set up, scaffolded or generated. It does not solve the exercise.
 argument-hint: "<day number>"
 ---
 
@@ -12,7 +12,7 @@ The day number comes from the arguments or the user's message; if none is given,
 
 ## Guardrails
 
-- **Add files only.** Never edit, overwrite, rename or delete an existing file, `notes.md` included. If a target file already exists, skip it and say so, even if it is empty.
+- **Add files only,** except for the layout of `notes.md` (step 2). Never edit, overwrite, rename or delete any other existing file. If a target file already exists, skip it and say so, even if it is empty.
 - **No extra code.** Solution files hold only the code `notes.md` shows. Don't implement function bodies, and don't add helpers, classes, docstrings, comments, `__main__` blocks or interactive demos.
 - **No new libraries.** Don't add dependencies or run `uv add`, `uv sync` or `pip`. Use only the imports in the skeletons; tests may also use `pytest`, which the project already has.
 - **Don't invent requirements.** If `notes.md` is unclear or contradicts itself, ask.
@@ -32,14 +32,28 @@ If a part has no skeleton, don't create its file or tests; say so.
 
 Also read `day_01/task.py`, `day_01/algorithm.py` and `day_01/test_day_01.py` once, for style only. Copy no code from them.
 
-### 2. Create the solution files
+### 2. Format the notes
+
+Rewrite `notes.md` as clean Markdown in the style of `day_01/notes.md`. Do this on every run, even if the other files already exist. If it is already clean, leave it alone.
+
+First copy the original to the scratchpad or another temporary folder outside the repo, since an uncommitted `notes.md` can't be restored from git.
+
+Change the layout only:
+
+- `#` for the title, `##` and `###` for the sections
+- fenced code blocks with a language for code, sample data and expected output, with line breaks and indentation restored
+- Markdown tables for tab-separated tables, lists and `- [ ]` for checklists
+
+Keep all wording, names, values, signatures and expected output as written. Remove only leftovers from web page widgets that repeat or mean nothing outside the page (stray numbers, `Index 0` labels, progress counters such as `0/10`). If you can't tell whether something is a leftover, keep it.
+
+### 3. Create the solution files
 
 - `task.py`: the Task skeleton.
 - `algorithm.py`: the Algorithm skeleton.
 
 Notes pasted from a web page often lose line breaks (`Iteratorfrom typing import ...`, `class X(TypedDict):    id: int`, several `assert`s on one line). Restore line breaks and indentation only. Keep every name, type, signature, default value and the `# Your implementation` / `...` body exactly as written.
 
-### 3. Create the tests
+### 4. Create the tests
 
 `test_day_NN.py` covers both files, in the style of `day_01/test_day_01.py`:
 
@@ -71,7 +85,7 @@ The user does the task first, so the algorithm tests stay commented out until th
 - Everything only the algorithm tests need goes inside the block: imports (no `# noqa`, which ruff reports as unused here), builders, constants and tests. Uncommenting the block must be the only edit the user has to make, and the file must pass lint both before and after.
 - Prefix each line with `# ` (a bare `#` on blank lines). Leave the banner separated from the block by a blank line so it is not uncommented with it.
 
-### 4. Format and check
+### 5. Format and check
 
 Write the Algorithm section uncommented at first, so it gets formatted and checked like the rest. Format only the files you just created:
 
@@ -89,6 +103,7 @@ Then comment out the Algorithm section and run `check.sh` again. ruff and format
 Keep it short:
 
 - files created, and files skipped because they already existed
+- whether `notes.md` was reformatted, what was removed from it, and where the original copy is
 - requirements in the notes that no test covers
 - that the algorithm tests are commented out at the end of the test file, to uncomment once the task is done
 - the check result, saying which failures are only because nothing is implemented yet
