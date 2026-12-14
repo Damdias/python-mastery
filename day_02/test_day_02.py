@@ -156,44 +156,44 @@ def test_input_is_not_modified() -> None:
 # Finish the task first, then uncomment the block below (select it, Cmd+/).
 # =============================================================================
 
-# from algorithm import two_sum
-#
-#
-# def test_two_sum_finds_pair() -> None:
-#     assert two_sum([2, 7, 11, 15], 9) == (0, 1)
-#
-#
-# def test_two_sum_pair_after_first_index() -> None:
-#     assert two_sum([3, 2, 4], 6) == (1, 2)
-#
-#
-# def test_two_sum_duplicate_numbers() -> None:
-#     assert two_sum([3, 3], 6) == (0, 1)
-#
-#
-# def test_two_sum_negative_numbers() -> None:
-#     assert two_sum([-3, 4, 3, 90], 0) == (0, 2)
-#
-#
-# def test_two_sum_no_pair() -> None:
-#     assert two_sum([1, 2, 3], 100) is None
-#
-#
-# def test_two_sum_empty_list() -> None:
-#     assert two_sum([], 10) is None
-#
-#
-# def test_two_sum_single_element() -> None:
-#     assert two_sum([5], 10) is None
-#
-#
-# def test_two_sum_zero_target() -> None:
-#     assert two_sum([0, 4, 3, 0], 0) == (0, 3)
-#
-#
-# def test_two_sum_does_not_modify_input() -> None:
-#     numbers = [3, 2, 4]
-#
-#     two_sum(numbers, 6)
-#
-#     assert numbers == [3, 2, 4]
+from algorithm import two_sum
+
+
+def test_two_sum_finds_pair() -> None:
+    assert two_sum([2, 7, 11, 15], 9) == (0, 1)
+
+
+def test_two_sum_pair_after_first_index() -> None:
+    assert two_sum([3, 2, 4], 6) == (1, 2)
+
+
+def test_two_sum_duplicate_numbers() -> None:
+    assert two_sum([3, 3], 6) == (0, 1)
+
+
+def test_two_sum_negative_numbers() -> None:
+    assert two_sum([-3, 4, 3, 90], 0) == (0, 2)
+
+
+def test_two_sum_no_pair() -> None:
+    assert two_sum([1, 2, 3], 100) is None
+
+
+def test_two_sum_empty_list() -> None:
+    assert two_sum([], 10) is None
+
+
+def test_two_sum_single_element() -> None:
+    assert two_sum([5], 10) is None
+
+
+def test_two_sum_zero_target() -> None:
+    assert two_sum([0, 4, 3, 0], 0) == (0, 3)
+
+
+def test_two_sum_does_not_modify_input() -> None:
+    numbers = [3, 2, 4]
+
+    two_sum(numbers, 6)
+
+    assert numbers == [3, 2, 4]
