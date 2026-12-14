@@ -30,7 +30,7 @@ To run one test: `uv run --no-sync pytest day_NN/test_day_NN.py::test_name -q --
 
 This is a practice repo: the user writes the solutions. If no mode is given, use **review**.
 
-- **review**: run the check, then point out bugs, edge cases `notes.md` asks for (rounding, filtering, empty input) and more idiomatic Python. Don't rewrite their code; show at most small snippets.
+- **review**: run the check, then point out bugs, edge cases `notes.md` asks for (rounding, filtering, empty input) and more idiomatic Python. Don't rewrite their code; show at most small snippets. If every check passes and both `task.py` and `algorithm.py` are complete, then run the `finish-day` skill to update the docs.
 - **hint**: give one next step or a concept to look up, not code.
 - **solve**: write a full solution only when the user asks for it explicitly. Follow the skeleton in `notes.md` exactly (names, `TypedDict`s, signatures, output format).
 - **test**: write pytest tests in `test_day_NN.py` from the sample data and expected output in `notes.md`, plus edge cases. Import sibling modules directly (`from task import ...`).
