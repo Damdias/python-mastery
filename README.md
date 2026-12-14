@@ -7,6 +7,7 @@ My daily and weekly Python practice.
 | Exercise | Topic | Status |
 | --- | --- | --- |
 | [Day 01](day_01/notes.md) | Salary aggregator: streaming input, filtering, metrics | Done |
+| [Day 02](day_02/notes.md) | Transaction processor: completed-only filtering, lazy batches; Two Sum | Done |
 | Week 01 | Salary report command-line tool | To do |
 
 ## Layout
@@ -21,7 +22,7 @@ Requires [uv](https://docs.astral.sh/uv/) and Python 3.13.
 ## Commands
 
 ```bash
-uv run --no-sync pytest            # run all tests
+for d in day_*; do uv run --no-sync pytest "$d"; done   # run all days
 uv run --no-sync pytest day_01     # run one day
 uv run --no-sync ruff check .      # lint
 uv run --no-sync ruff format .     # format
