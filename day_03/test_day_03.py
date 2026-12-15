@@ -156,44 +156,44 @@ def test_input_documents_are_not_mutated() -> None:
 # Finish the task first, then uncomment the block below (select it, Cmd+/).
 # =============================================================================
 
-# from algorithm import longest_consecutive
-#
-#
-# def test_longest_consecutive_example() -> None:
-#     assert longest_consecutive([100, 4, 200, 1, 3, 2]) == 4
-#
-#
-# def test_longest_consecutive_with_repeated_value() -> None:
-#     assert longest_consecutive([0, 3, 7, 2, 5, 8, 4, 6, 0, 1]) == 9
-#
-#
-# def test_longest_consecutive_empty_list() -> None:
-#     assert longest_consecutive([]) == 0
-#
-#
-# def test_longest_consecutive_single_number() -> None:
-#     assert longest_consecutive([5]) == 1
-#
-#
-# def test_longest_consecutive_all_duplicates() -> None:
-#     assert longest_consecutive([1, 1, 1]) == 1
-#
-#
-# def test_longest_consecutive_negative_numbers() -> None:
-#     assert longest_consecutive([-3, -2, -1, 0, 1]) == 5
-#
-#
-# def test_longest_consecutive_no_adjacent_values() -> None:
-#     assert longest_consecutive([10, 20, 30]) == 1
-#
-#
-# def test_longest_consecutive_picks_longest_sequence() -> None:
-#     assert longest_consecutive([1, 2, 3, 10, 11, 12, 13]) == 4
-#
-#
-# def test_longest_consecutive_does_not_modify_input() -> None:
-#     numbers = [100, 4, 200, 1, 3, 2]
-#
-#     longest_consecutive(numbers)
-#
-#     assert numbers == [100, 4, 200, 1, 3, 2]
+from algorithm import longest_consecutive
+
+
+def test_longest_consecutive_example() -> None:
+    assert longest_consecutive([100, 4, 200, 1, 3, 2]) == 4
+
+
+def test_longest_consecutive_with_repeated_value() -> None:
+    assert longest_consecutive([0, 3, 7, 2, 5, 8, 4, 6, 0, 1]) == 9
+
+
+def test_longest_consecutive_empty_list() -> None:
+    assert longest_consecutive([]) == 0
+
+
+def test_longest_consecutive_single_number() -> None:
+    assert longest_consecutive([5]) == 1
+
+
+def test_longest_consecutive_all_duplicates() -> None:
+    assert longest_consecutive([1, 1, 1]) == 1
+
+
+def test_longest_consecutive_negative_numbers() -> None:
+    assert longest_consecutive([-3, -2, -1, 0, 1]) == 5
+
+
+def test_longest_consecutive_no_adjacent_values() -> None:
+    assert longest_consecutive([10, 20, 30]) == 1
+
+
+def test_longest_consecutive_picks_longest_sequence() -> None:
+    assert longest_consecutive([1, 2, 3, 10, 11, 12, 13]) == 4
+
+
+def test_longest_consecutive_does_not_modify_input() -> None:
+    numbers = [100, 4, 200, 1, 3, 2]
+
+    longest_consecutive(numbers)
+
+    assert numbers == [100, 4, 200, 1, 3, 2]
