@@ -2,11 +2,11 @@ def longest_unique_substring(s: str) -> int:
     seen = set()
     left = 0
     max_len = 0
-    for a in s:
-        while a in seen:
+    for char in s:
+        while char in seen:
             seen.remove(s[left])
             left += 1
 
-        seen.add(a)
+        seen.add(char)
         max_len = max(max_len, len(seen))
     return max_len
