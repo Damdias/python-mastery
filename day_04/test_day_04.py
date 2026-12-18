@@ -206,31 +206,31 @@ def test_input_is_not_mutated() -> None:
 # Finish the task first, then uncomment the block below (select it, Cmd+/).
 # =============================================================================
 
-# from algorithm import longest_unique_substring
-#
-#
-# def test_longest_unique_substring_examples() -> None:
-#     assert longest_unique_substring("abcabcbb") == 3
-#     assert longest_unique_substring("pwwkew") == 3
-#
-#
-# def test_longest_unique_substring_all_same() -> None:
-#     assert longest_unique_substring("bbbbb") == 1
-#
-#
-# def test_longest_unique_substring_empty() -> None:
-#     assert longest_unique_substring("") == 0
-#
-#
-# def test_longest_unique_substring_all_unique() -> None:
-#     assert longest_unique_substring("abcdef") == 6
-#
-#
-# def test_longest_unique_substring_repeat_inside_window() -> None:
-#     assert longest_unique_substring("abba") == 2
-#     assert longest_unique_substring("dvdf") == 3
-#     assert longest_unique_substring("tmmzuxt") == 5
-#
-#
-# def test_longest_unique_substring_with_spaces() -> None:
-#     assert longest_unique_substring("a b a") == 3
+from algorithm import longest_unique_substring
+
+
+def test_longest_unique_substring_examples() -> None:
+    assert longest_unique_substring("abcabcbb") == 3
+    assert longest_unique_substring("pwwkew") == 3
+
+
+def test_longest_unique_substring_all_same() -> None:
+    assert longest_unique_substring("bbbbb") == 1
+
+
+def test_longest_unique_substring_empty() -> None:
+    assert longest_unique_substring("") == 0
+
+
+def test_longest_unique_substring_all_unique() -> None:
+    assert longest_unique_substring("abcdef") == 6
+
+
+def test_longest_unique_substring_repeat_inside_window() -> None:
+    assert longest_unique_substring("abba") == 2
+    assert longest_unique_substring("dvdf") == 3
+    assert longest_unique_substring("tmmzuxt") == 5
+
+
+def test_longest_unique_substring_with_spaces() -> None:
+    assert longest_unique_substring("a b a") == 3
