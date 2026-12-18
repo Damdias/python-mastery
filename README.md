@@ -9,6 +9,7 @@ My daily and weekly Python practice.
 | [Day 01](day_01/notes.md) | Salary aggregator: streaming input, filtering, metrics | Done |
 | [Day 02](day_02/notes.md) | Transaction processor: completed-only filtering, lazy batches; Two Sum | Done |
 | [Day 03](day_03/notes.md) | Multi-tenant duplicate document detection: normalization, lazy streaming; Longest Consecutive Sequence | Done |
+| [Day 04](day_04/notes.md) | Order transformer: flatten nested orders, financial summary; Longest Substring Without Repeating Characters | Done |
 | Week 01 | Salary report command-line tool | To do |
 
 ## Layout
