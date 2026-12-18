@@ -1,5 +1,5 @@
 def longest_unique_substring(s: str) -> int:
-    seen = set()
+    seen: set[str] = set()
     left = 0
     max_len = 0
     for char in s:
